@@ -1,34 +1,45 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Muhammad Hedia Abd-Elhamed - CV</title>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Muhammad Bakr - CV</title>
 <style>
-:root{font-family:"Times New Roman",Times,serif;color:#171717;background:#fff}
-body{max-width:900px;margin:18px auto;padding:0 24px;font-size:11pt;line-height:1.15}
-header{margin-bottom:2px}h1{font-size:20pt;line-height:1.1;color:#315b8b;margin:0 0 3px;font-weight:700}
-.contact{font-size:9pt;line-height:1.2;margin:0;color:#444}a{color:#1f5a94;text-decoration:underline}
-section{margin-top:4px}.section-title{font-size:11pt;line-height:1.1;text-transform:uppercase;letter-spacing:.15px;color:#315b8b;border-bottom:1px solid #8198b2;padding-bottom:1px;margin:0 0 1px}
-p{margin:0 0 1.4px}.skills ul,.projects ul,.achievements ul{margin:2px 0 2px;padding-left:17px}.skills li,.projects li,.achievements li{margin:0 0 1.2px;padding-left:1px}
-.edu-school{font-weight:bold;margin-bottom:1px}.edu-meta{margin:0}
-.project{margin:0 0 1px}.project h3{font-size:10pt;line-height:1.1;margin:0 0 1px}.stack{font-size:8.6pt;color:#555;margin:0 0 1px}.project ul{margin-top:1px}
-@page{size:A4;margin:10mm}@media print{body{max-width:none;margin:0;padding:0}a{color:#1f5a94;text-decoration:underline}}
+:root{font-family:Georgia,"Times New Roman",Times,serif;color:#161616;background:#fff;--accent:#315b8b;--muted:#4f4f4f;--hair:#c9d2dc}
+body{max-width:900px;margin:20px auto;padding:0 26px;font-size:9.6pt;line-height:1.3}
+a{color:var(--accent);text-decoration:none}
+.masthead{display:flex;justify-content:space-between;align-items:flex-end;border-bottom:1.6pt solid var(--accent);padding-bottom:5pt}
+.brand{flex:1 1 auto}
+h1{font-size:25pt;line-height:1;letter-spacing:.06em;margin:0}
+.role{font-family:Arial,Helvetica,sans-serif;font-size:7.7pt;line-height:1.3;letter-spacing:.075em;color:var(--accent);margin:5pt 0 0}
+.contact{font-family:Arial,Helvetica,sans-serif;font-size:7.9pt;line-height:1.55;color:var(--muted);text-align:right;margin:0;flex:0 0 auto;padding-left:12pt}
+.contact p{margin:0}
+section{margin-top:8pt}
+.section-title{font-family:Arial,Helvetica,sans-serif;font-size:8.3pt;line-height:1;letter-spacing:.075em;color:var(--accent);border-top:.9pt solid var(--hair);padding-top:3.5pt;margin:0 0 4pt;font-weight:700}
+.lede{font-size:9.7pt;line-height:1.38;margin:0}
+ul{margin:2.5pt 0 0;padding-left:13pt}
+li{margin:0 0 1.4pt;padding-left:1pt}
+li::marker{color:var(--accent)}
+.edu{margin:0}
+.project{margin:0 0 3pt}
+.project+.project{border-top:.5pt solid #e1e7ee;margin-top:0;padding-top:4pt}
+.kicker{font-family:Arial,Helvetica,sans-serif;font-size:7pt;line-height:1.2;letter-spacing:.075em;color:#6b7885;margin:0}
+.kicker .idx{color:var(--accent);font-weight:700}
+.phead{font-size:9.9pt;line-height:1.2;margin:1pt 0 0;font-weight:700}
+.stack{font-family:Arial,Helvetica,sans-serif;font-size:7.5pt;line-height:1.35;color:#5b5b5b;margin:1.5pt 0 0}
+@page{size:A4;margin:10mm}
+@media print{body{max-width:none;margin:0;padding:0}a{color:var(--accent);text-decoration:none}}
 </style></head><body>
-<header><h1>MUHAMMAD HEDIA ABD-ELHAMED</h1><p class="contact">Junior Java Backend Developer | El Basatin, Cairo, Egypt | +20 11 2892 9474 | <a href="mailto:m7mdhedia3bd@gmail.com">m7mdhedia3bd@gmail.com</a> | <a href="https://github.com/Mr-Wolv">GitHub</a> | <a href="https://mr-wolv.github.io/Mr-Wolv/">Portfolio</a> | <a href="https://www.linkedin.com/in/muhammad-bakr-21582b3ab/">LinkedIn</a></p></header>
-<section><h2 class="section-title">SUMMARY</h2><p>Junior Java Backend Developer and recent Computer Science graduate, focused on Java backend engineering with Spring Boot and PostgreSQL. Built role-aware platforms, event-driven services, financial reconciliation systems, and reproducible database performance experiments across Java 21 and Java 25. Project work spans Docker, CI/CD, Kubernetes, and AWS serverless workflows validated locally with LocalStack.</p></section>
-<section class="skills"><h2 class="section-title">SKILLS</h2><ul>
-<li><strong>Languages:</strong> Java, Python, C++, C#, JavaScript, SQL</li>
-<li><strong>Backend:</strong> Spring Framework (Spring Boot, Spring Security, Spring Data JPA, Spring MVC), Hibernate, REST APIs, Microservices, JDBC, JWT</li>
-<li><strong>Data:</strong> PostgreSQL, Oracle SQL/PLSQL, MongoDB, Flyway</li>
-<li><strong>Systems &amp; Cloud:</strong> Linux, Apache Kafka, Event-Driven Architecture, Kubernetes, AWS (SQS, Lambda, DynamoDB, S3, IAM; LocalStack validated), Terraform</li>
-<li><strong>Testing &amp; Delivery:</strong> JUnit 5, Mockito, Testcontainers, OpenAPI/Swagger, Postman, Docker, Git, GitHub Actions, Maven, Gradle, CI/CD</li>
-<li><strong>Concepts:</strong> OOP, SOLID, Design Patterns, Multithreading &amp; Concurrency, Transactions, SDLC, Unit &amp; Integration Testing, Agile/Scrum, Data Structures &amp; Algorithms, Problem Solving</li>
+<header class="masthead"><div class="brand"><h1>MUHAMMAD BAKR</h1><p class="role">GRADUATE SOFTWARE ENGINEER &mdash; BACKEND &amp; FULL-STACK DEVELOPMENT</p></div><div class="contact"><p>+20 11 2892 9474</p><p><a href="mailto:m7mdhedia3bd@gmail.com">m7mdhedia3bd@gmail.com</a></p><p><a href="https://github.com/Mr-Wolv">GitHub</a> | <a href="https://mr-wolv.github.io/Mr-Wolv/">Portfolio</a> | <a href="https://www.linkedin.com/in/muhammad-bakr-21582b3ab/">LinkedIn</a></p></div></header>
+<section><h2 class="section-title">SUMMARY</h2><p class="lede">I enjoy working on software as a connected system: following a user workflow from the interface through backend logic to the data it changes. What interests me is how those layers constrain each other &mdash; how a decision in one becomes a correctness or performance problem in another &mdash; and how implementation and measurement together establish whether a solution actually holds.</p></section>
+<section><h2 class="section-title">SKILLS</h2><ul>
+<li><strong>Languages:</strong> Java, TypeScript, JavaScript, SQL</li>
+<li><strong>Backend:</strong> Spring Boot, Spring Security, Spring Data JPA, Hibernate, REST APIs, SSE streaming</li>
+<li><strong>Data:</strong> PostgreSQL, schema design, query-plan analysis (EXPLAIN), pagination strategies, Flyway</li>
+<li><strong>Frontend:</strong> React, Angular, Vite, HTML/CSS</li>
+<li><strong>Delivery &amp; Testing:</strong> Docker, Docker Compose, nginx, GitHub Actions, Git, Maven, JUnit, Mockito, Testcontainers, k6</li>
+<li><strong>Concepts:</strong> OOP, SOLID, Design Patterns, Multithreading &amp; Concurrency, Transactions, Idempotency</li>
 </ul></section>
-<section><h2 class="section-title">EDUCATION</h2><p class="edu-school">Cairo University - Faculty of Science</p><p class="edu-meta">Bachelor of Science (B.Sc.) in Computer Science | Oct 2021 - Jan 2026 | GPA: 3.289 out of 5 | Very Good with Honors</p></section>
-
-<section class="projects"><h2 class="section-title">PROJECTS</h2>
-<div class="project"><h3><a href="https://github.com/Mr-Wolv/MerHouseSuite_Bakr101_2026">MerHouse - B2B Fulfillment Coordination Platform</a></h3><p class="stack">Java 21 | Spring Boot | Spring Security | Spring Data JPA | PostgreSQL | React/TypeScript | Docker | GitHub Actions</p><ul><li>Built a role-aware B2B fulfillment platform for merchants, warehouse providers, and operators, covering inventory, inbound stock, orders, allocation, fulfillment, exceptions, shipments, notifications, and service accountability.</li><li>Implemented tenant-aware Spring Boot REST APIs with Spring Security and PostgreSQL, including transactional outbox, inventory locking, partial allocation/backorders, shipment state transitions, and OpenAPI.</li><li>Delivered React/TypeScript and Capacitor Android clients with automated tests. Packaged with Docker Compose and automated CI through GitHub Actions.</li></ul></div>
-<div class="project"><h3><a href="https://github.com/Mr-Wolv/EventFlow_Bakr101_2026">EventFlow - Distributed Event-Driven Backend</a></h3><p class="stack">Java 25 | Spring Boot 3.5 | Apache Kafka | Kubernetes | AWS | Terraform | LocalStack | GitHub Actions</p><ul><li>Built two independently deployable Spring Boot microservices using Kafka, at-least-once processing, event-ID idempotency, retries, and dead-letter handling; deployed with Strimzi on Kubernetes, smoke-tested in-cluster.</li><li>Implemented an AWS serverless variant using SQS, Lambda (Java 21), DynamoDB, S3, IAM, and Terraform. Validated locally with LocalStack: enforced IAM, durable idempotency; no production AWS deployment is claimed.</li></ul></div>
-<div class="project"><h3><a href="https://github.com/Mr-Wolv/QueryForge_Bakr101_2026">QueryForge - PostgreSQL Performance Engineering Service</a></h3><p class="stack">Java 25 | Spring Boot 3.5.5 | PostgreSQL 17 | Docker | k6</p><ul><li>Built reproducible k6 benchmarks for a deterministic 1M-row PostgreSQL catalog; reduced filtered-search p95 from 8.18 s to 130 ms (~63x) at 10 req/s with a workload-shaped composite index.</li><li>Compared OFFSET and keyset pagination, index ordering, and workloads up to 200 concurrent users; identified the 10-connection pool as the next measured bottleneck using EXPLAIN (ANALYZE, BUFFERS).</li></ul></div>
-<div class="project"><h3><a href="https://github.com/Mr-Wolv/Reconcile_Bakr101_2026">Reconcile - Payment &amp; Settlement Reconciliation Engine</a></h3><p class="stack">Java 25 | Spring Boot | Spring Security | Spring Data JPA | PostgreSQL 18 | Flyway | Docker | GitHub Actions</p><ul><li>Built a double-entry payments backend where the database enforces the financial invariants - 23 tables, 36 indexes, 10 triggers - across a create-authorize-capture-settle-refund lifecycle, payouts, and an append-only audit trail reconstructable from the database alone.</li><li>Ingested signed provider webhooks over the raw bytes with replay protection, proved idempotency under 32 concurrent retries, and reconciled ledger-derived expectations against settlement records deterministically across 50 subjects and all nine outcomes, byte for byte; 354 tests (353 passed, 1 deliberately skipped, 0 failed). Validated prototype: not production-ready, not PCI compliant, no real payment processing.</li></ul></div></section>
-<section class="achievements"><h2 class="section-title">ACHIEVEMENTS</h2><p>Ranked #1 nationally in Computer Science and #7 nationally in Mathematics across Faculties of Science, Egypt (2026 graduates) | #2 in Mathematics at Cairo University</p></section>
-
-<section><h2 class="section-title">LANGUAGES</h2><p>Arabic - Native | English - C1-level proficiency</p></section>
+<section><h2 class="section-title">EDUCATION</h2><p class="edu"><strong>Cairo University - Faculty of Science</strong> | Bachelor of Science in Computer Science</p></section>
+<section><h2 class="section-title">PROJECTS</h2>
+<div class="project"><p class="kicker"><span class="idx">01</span> / FULL-STACK APPLICATION</p><h3 class="phead"><a href="https://github.com/Mr-Wolv/MerHouseSuite_Bakr101_2026">MerHouse - B2B Fulfillment Coordination Platform</a></h3><p class="stack">Java 21 | Spring Boot | Spring Security | Spring Data JPA | PostgreSQL | React / TypeScript | Docker | nginx | GitHub Actions</p><ul><li>Built a role-aware B2B fulfillment platform for merchants, warehouse providers and operators, covering inventory and inbound stock, orders, allocation, fulfillment, exceptions, shipments and operator accountability.</li><li>Implemented tenant-aware Spring Boot REST APIs with Spring Security and Spring Data JPA over PostgreSQL, including a transactional outbox, inventory locking, partial allocation with backorders, and guarded shipment state transitions.</li><li>Built the React / TypeScript client and a Capacitor Android client against the same APIs, and packaged the stack with Docker Compose behind nginx with a GitHub Actions quality gate.</li></ul></div>
+<div class="project"><p class="kicker"><span class="idx">02</span> / PERFORMANCE ENGINEERING</p><h3 class="phead"><a href="https://github.com/Mr-Wolv/QueryForge_Bakr101_2026">QueryForge - Full-Stack Database Performance Platform</a></h3><p class="stack">Java 25 | Spring Boot | Angular | PostgreSQL | Docker | k6</p><ul><li>Built an Angular console over a Spring Boot service that runs reproducible k6 experiments against a deterministic PostgreSQL catalog of 1,000,000 rows, streaming run progress to the browser over SSE.</li><li>Reduced filtered-search p95 from 8.18 s to 130 ms (~63x) with a workload-shaped composite index at 10 req/s in the historical experiment. Re-measured 30 November 2026 with the rate limiter disabled, against each configuration's no-index baseline: 58–79x p50 / 36–80x p95 at 10 connections (historical) and ≈46x p50 / 34x p95 at 25 (current), with absolute latency host-specific. Historical OFFSET versus keyset pagination at 50K depth measured 129 ms versus 40 ms p50, reproduced at 157 ms versus 52 ms.</li><li>Held throughput between ~36 and ~43 req/s from 10 to 200 concurrent users with zero errors in the historical run; the 30 November re-run at the same 10-connection configuration, rate limiter disabled, measured ~27 req/s on a 4-core host. Query plans were analysed separately with EXPLAIN (ANALYZE, BUFFERS).</li></ul></div>
+<div class="project"><p class="kicker"><span class="idx">03</span> / BACKEND SYSTEMS</p><h3 class="phead"><a href="https://github.com/Mr-Wolv/Reconcile_Bakr101_2026">Reconcile - Payment &amp; Settlement Reconciliation Prototype</a></h3><p class="stack">Java 25 | Spring Boot | PostgreSQL | Flyway | Docker | GitHub Actions</p><ul><li>Built a double-entry payments and settlement reconciliation prototype in which PostgreSQL enforces the financial invariants - 23 tables, 36 indexes, 10 triggers (8 regular, 2 constraint) - across a create-authorize-capture-settle-refund lifecycle with an append-only audit trail.</li><li>Reconciled ledger-derived expectations against settlement records deterministically across 50 subjects and 9 outcomes, and modelled terminal-state transitions so invalid status changes are rejected by the database rather than by application code.</li><li>Ingested HMAC-signed provider webhooks over the raw bytes with replay protection and proved idempotency under 32 concurrent retries. In CI, 354 tests were reported: 353 passed, 1 skipped and 0 failed (150 unit, 204 integration). Simulation prototype; no real payment processing or production deployment.</li></ul></div></section>
+<section><h2 class="section-title">LANGUAGES</h2><p>Arabic - Native</p></section>
 </body></html>
