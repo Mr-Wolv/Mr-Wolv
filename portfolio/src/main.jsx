@@ -13,6 +13,7 @@ const profile = {
   eventflow: 'https://github.com/Mr-Wolv/EventFlow_Bakr101_2026',
   queryforge: 'https://github.com/Mr-Wolv/QueryForge_Bakr101_2026',
   reconcile: 'https://github.com/Mr-Wolv/Reconcile_Bakr101_2026',
+  ticketsmanage: 'https://github.com/Mr-Wolv/TicketsManage',
   chess: 'https://github.com/Mr-Wolv/Chess_Studio',
   skillsRepo: 'https://github.com/Mr-Wolv/Skill_Playground_Bakr101_2026',
   baseUrl: import.meta.env.BASE_URL
@@ -91,7 +92,8 @@ function App() {
                 <li>Delivered React/TypeScript and Capacitor Android clients with automated tests. Packaged with Docker Compose and automated CI through GitHub Actions.</li>
               </ul>
               <div className="tag-row"><span>Java 21</span><span>Spring Boot</span><span>Spring Security</span><span>PostgreSQL</span><span>React</span><span>TypeScript</span><span>Capacitor</span><span>Docker</span><span>GitHub Actions</span></div>
-              <div className="project-links"><a href={profile.merhouseLive} target="_blank" rel="noreferrer">Live app <Arrow /></a><a href={profile.merhouse} target="_blank" rel="noreferrer">Source & documentation <Arrow /></a><a href={profile.merhouseApi} target="_blank" rel="noreferrer">Backend <Arrow /></a></div>
+              <div className="project-links"><a href={profile.merhouseLive} target="_blank" rel="noreferrer">Deployment target <Arrow /></a><a href={profile.merhouse} target="_blank" rel="noreferrer">Source & documentation <Arrow /></a><a href={profile.merhouseApi} target="_blank" rel="noreferrer">Backend target <Arrow /></a></div>
+              <p className="muted">Deployed frontend and backend are <strong>probed, not monitored</strong>: both answered 200 on 30 November 2026, and the backend refuses non-API paths with 403 when re-checked on 2 December 2026 — open the frontend rather than the API root. Uptime is not guaranteed, so the local Docker Compose stack is the reproducible path; the repository README records the probe.</p>
             </div>
             <div className="project-side"><div className="architecture"><span>React / Vite</span><b>↓</b><span>REST API</span><b>↓</b><span>Spring Boot</span><b>↓</b><span>PostgreSQL</span></div><small>Web + Android shell · automated tests · CI quality gates</small></div>
           </article>
@@ -115,7 +117,7 @@ function App() {
             <div className="project-number">03</div>
             <div className="project-body">
               <div className="project-title-row"><div><p className="project-kicker">DATABASE & PERFORMANCE ENGINEERING</p><h3>QueryForge</h3></div><span className="pill">PostgreSQL performance</span></div>
-              <p className="project-description">A Spring Boot service for reproducible PostgreSQL experiments across dataset scale, query plans, indexing, pagination, and concurrency. At 1M rows, a workload-shaped composite index reduced filtered-search p95 from 8.18 s to 130 ms (~63x) at 10 req/s.</p>
+              <p className="project-description">A Spring Boot service for reproducible PostgreSQL experiments across dataset scale, query plans, indexing, pagination, and concurrency. At 1M rows, a workload-shaped composite index reduced filtered-search p95 from 8.18 s to 130 ms at 10 req/s, recorded under the historical 10-connection configuration; both configurations were re-measured on 30 November 2026 at a 34–80× p95 improvement, and absolute latency is host-specific.</p>
               <div className="tag-row"><span>Java 25</span><span>Spring Boot 3.5.5</span><span>PostgreSQL 17</span><span>Docker</span><span>k6</span><span>EXPLAIN ANALYZE</span><span>Testcontainers</span><span>GitHub Actions</span></div>
               <div className="project-links"><a href={profile.queryforge} target="_blank" rel="noreferrer">Source, benchmarks & evidence <Arrow /></a></div>
               <p className="muted">Compared OFFSET and keyset pagination, index ordering, and workloads up to 200 concurrent users; EXPLAIN (ANALYZE, BUFFERS) identified the 10-connection pool as the next measured bottleneck.</p>
@@ -135,10 +137,22 @@ function App() {
             <div className="project-side"><div className="architecture"><span>Payments API</span><b>↓</b><span>Double-entry ledger</span><b>↓</b><span>PostgreSQL 18</span><b>↕</b><span>Reconciliation engine</span></div><small>Database-enforced invariants · signed webhooks · idempotent APIs · append-only audit trail</small></div>
           </article>
 
+          <article className="project-feature project-feature-secondary">
+            <div className="project-number">05</div>
+            <div className="project-body">
+              <div className="project-title-row"><div><p className="project-kicker">LOCAL-FIRST TOOLING</p><h3>TicketsManage</h3></div><span className="pill">Ticket intelligence</span></div>
+              <p className="project-description">A local-first ticket intelligence and staff-performance application. It collects ticket records through the dashboard's own Transcripts panel, classifies closing reasons deterministically, calculates staff points, routes uncertain wording to human review, and exports reports — all on the operator's own machine, with data, browser profile and backups staying local.</p>
+              <div className="tag-row"><span>TypeScript</span><span>React / Vite</span><span>Express 5</span><span>SQLite</span><span>Vitest</span><span>Local-first</span></div>
+              <div className="project-links"><a href={profile.ticketsmanage} target="_blank" rel="noreferrer">Source &amp; documentation <Arrow /></a></div>
+              <p className="muted">215 Vitest tests across 18 files, with CI gating typecheck, tests and production build; three Playwright specs are written but not yet executed. Live classification is deterministic and returns an explicit fallback plus a review item rather than a guess — the local model is used only for offline evaluation, so no hybrid accuracy is claimed.</p>
+            </div>
+            <div className="project-side"><div className="architecture"><span>Browser profile</span><b>↓</b><span>Express 5 API</span><b>↓</b><span>SQLite</span><b>↕</b><span>Deterministic classifier</span></div><small>Local-only runtime · human review · exports · 215 tests in CI</small></div>
+          </article>
+
           <div className="section-head work-subhead"><h2>More work.</h2><p>Other projects remain public for deeper technical review.</p></div>
           <div className="work-grid">
-            <article className="work-card"><span className="card-index">05</span><h3>Chess Studio</h3><p>A Windows chess application with an MVC-inspired structure, Stockfish integration, packaged releases, and CI-driven builds.</p><a href={profile.chess} target="_blank" rel="noreferrer">Read the project repo <Arrow /></a></article>
-            <article className="work-card"><span className="card-index">06</span><h3>Engineering Tooling</h3><p>A governed engineering-skill repository with catalog validation, mirror parity checks, documentation, and automation for AI-assisted development workflows.</p><a href={profile.skillsRepo} target="_blank" rel="noreferrer">Explore the tooling repo <Arrow /></a></article>
+            <article className="work-card"><span className="card-index">06</span><h3>Chess Studio</h3><p>A Windows chess application with an MVC-inspired structure, Stockfish integration, packaged releases, and CI-driven builds.</p><a href={profile.chess} target="_blank" rel="noreferrer">Read the project repo <Arrow /></a></article>
+            <article className="work-card"><span className="card-index">07</span><h3>Engineering Tooling</h3><p>A governed engineering-skill repository with catalog validation, mirror parity checks, documentation, and automation for AI-assisted development workflows.</p><a href={profile.skillsRepo} target="_blank" rel="noreferrer">Explore the tooling repo <Arrow /></a></article>
           </div>
         </section>
 
