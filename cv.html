@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Muhammad Bakr - CV</title>
+<style>
+:root{font-family:Georgia,"Times New Roman",Times,serif;color:#161616;background:#fff;--accent:#315b8b;--muted:#4f4f4f;--hair:#c9d2dc}
+body{max-width:900px;margin:20px auto;padding:0 26px;font-size:9.6pt;line-height:1.3}
+a{color:var(--accent);text-decoration:none}
+.masthead{display:flex;justify-content:space-between;align-items:flex-end;border-bottom:1.6pt solid var(--accent);padding-bottom:5pt}
+.brand{flex:1 1 auto}
+h1{font-size:25pt;line-height:1;letter-spacing:.06em;margin:0}
+.role{font-family:Arial,Helvetica,sans-serif;font-size:7.7pt;line-height:1.3;letter-spacing:.075em;color:var(--accent);margin:5pt 0 0}
+.contact{font-family:Arial,Helvetica,sans-serif;font-size:7.9pt;line-height:1.55;color:var(--muted);text-align:right;margin:0;flex:0 0 auto;padding-left:12pt}
+.contact p{margin:0}
+section{margin-top:8pt}
+.section-title{font-family:Arial,Helvetica,sans-serif;font-size:8.3pt;line-height:1;letter-spacing:.075em;color:var(--accent);border-top:.9pt solid var(--hair);padding-top:3.5pt;margin:0 0 4pt;font-weight:700}
+.lede{font-size:9.7pt;line-height:1.38;margin:0}
+ul{margin:2.5pt 0 0;padding-left:13pt}
+li{margin:0 0 1.4pt;padding-left:1pt}
+li::marker{color:var(--accent)}
+.edu{margin:0}
+.project{margin:0 0 3pt}
+.project+.project{border-top:.5pt solid #e1e7ee;margin-top:0;padding-top:4pt}
+.kicker{font-family:Arial,Helvetica,sans-serif;font-size:7pt;line-height:1.2;letter-spacing:.075em;color:#6b7885;margin:0}
+.kicker .idx{color:var(--accent);font-weight:700}
+.phead{font-size:9.9pt;line-height:1.2;margin:1pt 0 0;font-weight:700}
+.stack{font-family:Arial,Helvetica,sans-serif;font-size:7.5pt;line-height:1.35;color:#5b5b5b;margin:1.5pt 0 0}
+@page{size:A4;margin:10mm}
+@media print{body{max-width:none;margin:0;padding:0}a{color:var(--accent);text-decoration:none}}
+</style></head><body>
+<header class="masthead"><div class="brand"><h1>MUHAMMAD BAKR</h1><p class="role">GRADUATE SOFTWARE ENGINEER &mdash; BACKEND &amp; FULL-STACK DEVELOPMENT</p></div><div class="contact"><p>+20 11 2892 9474</p><p><a href="mailto:m7mdhedia3bd@gmail.com">m7mdhedia3bd@gmail.com</a></p><p><a href="https://github.com/Mr-Wolv">GitHub</a> | <a href="https://mr-wolv.github.io/Mr-Wolv/">Portfolio</a> | <a href="https://www.linkedin.com/in/muhammad-bakr-21582b3ab/">LinkedIn</a></p></div></header>
+<section><h2 class="section-title">SUMMARY</h2><p class="lede">I enjoy working on software as a connected system: following a user workflow from the interface through backend logic to the data it changes. What interests me is how those layers constrain each other &mdash; how a decision in one becomes a correctness or performance problem in another &mdash; and how implementation and measurement together establish whether a solution actually holds.</p></section>
+<section><h2 class="section-title">SKILLS</h2><ul>
+<li><strong>Languages:</strong> Java, TypeScript, JavaScript, SQL</li>
+<li><strong>Backend:</strong> Spring Boot, Spring Security, Spring Data JPA, Hibernate, REST APIs, SSE streaming</li>
+<li><strong>Data:</strong> PostgreSQL, schema design, query-plan analysis (EXPLAIN), pagination strategies, Flyway</li>
+<li><strong>Frontend:</strong> React, Angular, Vite, HTML/CSS</li>
+<li><strong>Delivery &amp; Testing:</strong> Docker, Docker Compose, nginx, GitHub Actions, Git, Maven, JUnit, Mockito, Testcontainers, k6</li>
+<li><strong>Concepts:</strong> OOP, SOLID, Design Patterns, Multithreading &amp; Concurrency, Transactions, Idempotency</li>
+</ul></section>
+<section><h2 class="section-title">EDUCATION</h2><p class="edu"><strong>Cairo University - Faculty of Science</strong> | Bachelor of Science in Computer Science</p></section>
+<section><h2 class="section-title">PROJECTS</h2>
+<div class="project"><p class="kicker"><span class="idx">01</span> / FULL-STACK APPLICATION</p><h3 class="phead"><a href="https://github.com/Mr-Wolv/MerHouseSuite_Bakr101_2026">MerHouse - B2B Fulfillment Coordination Platform</a></h3><p class="stack">Java 21 | Spring Boot | Spring Security | Spring Data JPA | PostgreSQL | React / TypeScript | Docker | nginx | GitHub Actions</p><ul><li>Built a role-aware B2B fulfillment platform for merchants, warehouse providers and operators, covering inventory and inbound stock, orders, allocation, fulfillment, exceptions, shipments and operator accountability.</li><li>Implemented tenant-aware Spring Boot REST APIs with Spring Security and Spring Data JPA over PostgreSQL, including a transactional outbox, inventory locking, partial allocation with backorders, and guarded shipment state transitions.</li><li>Built the React / TypeScript client and a Capacitor Android client against the same APIs, and packaged the stack with Docker Compose behind nginx with a GitHub Actions quality gate.</li></ul></div>
+<div class="project"><p class="kicker"><span class="idx">02</span> / PERFORMANCE ENGINEERING</p><h3 class="phead"><a href="https://github.com/Mr-Wolv/QueryForge_Bakr101_2026">QueryForge - Full-Stack Database Performance Platform</a></h3><p class="stack">Java 25 | Spring Boot | Angular | PostgreSQL | Docker | k6</p><ul><li>Built an Angular console over a Spring Boot service that runs reproducible k6 experiments against a deterministic PostgreSQL catalog of 1,000,000 rows, streaming run progress to the browser over SSE.</li><li>Reduced filtered-search p95 from 8.18 s to 130 ms (~63x) with a workload-shaped composite index at 10 req/s in the historical experiment. Re-measured 30 November 2026 with the rate limiter disabled, against each configuration's no-index baseline: 58–79x p50 / 36–80x p95 at 10 connections (historical) and ≈46x p50 / 34x p95 at 25 (current), with absolute latency host-specific. Historical OFFSET versus keyset pagination at 50K depth measured 129 ms versus 40 ms p50, reproduced at 157 ms versus 52 ms.</li><li>Held throughput between ~36 and ~43 req/s from 10 to 200 concurrent users with zero errors in the historical run; the 30 November re-run at the same 10-connection configuration, rate limiter disabled, measured ~27 req/s on a 4-core host. Query plans were analysed separately with EXPLAIN (ANALYZE, BUFFERS).</li></ul></div>
+<div class="project"><p class="kicker"><span class="idx">03</span> / BACKEND SYSTEMS</p><h3 class="phead"><a href="https://github.com/Mr-Wolv/Reconcile_Bakr101_2026">Reconcile - Payment &amp; Settlement Reconciliation Prototype</a></h3><p class="stack">Java 25 | Spring Boot | PostgreSQL | Flyway | Docker | GitHub Actions</p><ul><li>Built a double-entry payments and settlement reconciliation prototype in which PostgreSQL enforces the financial invariants - 23 tables, 36 indexes, 10 triggers (8 regular, 2 constraint) - across a create-authorize-capture-settle-refund lifecycle with an append-only audit trail.</li><li>Reconciled ledger-derived expectations against settlement records deterministically across 50 subjects and 9 outcomes, and modelled terminal-state transitions so invalid status changes are rejected by the database rather than by application code.</li><li>Ingested HMAC-signed provider webhooks over the raw bytes with replay protection and proved idempotency under 32 concurrent retries. In CI, 354 tests were reported: 353 passed, 1 skipped and 0 failed (150 unit, 204 integration). Simulation prototype; no real payment processing or production deployment.</li></ul></div></section>
+<section><h2 class="section-title">LANGUAGES</h2><p>Arabic - Native</p></section>
+</body></html>
