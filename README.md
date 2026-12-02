@@ -1,8 +1,8 @@
-# Muhammad Bakr - Junior Java Backend Developer
+# Muhammad Bakr — Graduate Software Engineer
 
-**Location:** El Basatin, Cairo, Egypt
+**Location:** Cairo, Egypt
 
-Junior Java Backend Developer and recent Computer Science graduate, focused on Java backend engineering with Spring Boot and PostgreSQL. Built role-aware platforms, event-driven services, financial reconciliation systems, and reproducible database performance experiments across Java 21 and Java 25. Project work spans Docker, CI/CD, Kubernetes, and AWS serverless workflows validated locally with LocalStack.
+Graduate Software Engineer focused on backend and full-stack development with Java and Spring Boot, and on PostgreSQL performance. Built role-aware platforms, event-driven services, financial reconciliation systems, and reproducible database performance experiments across Java 21 and Java 25. Project work spans Docker, CI/CD, Kubernetes, and AWS serverless workflows validated locally with LocalStack.
 
 ## Skills
 
@@ -16,8 +16,7 @@ Junior Java Backend Developer and recent Computer Science graduate, focused on J
 ## Education
 
 **Cairo University — Faculty of Science**  
-Bachelor of Science (B.Sc.) in Computer Science · Oct 2021 - Jan 2026  
-GPA: 3.289 out of 5 · Very Good with Honors
+Bachelor of Science (B.Sc.) in Computer Science · Oct 2021 - Jan 2026
 
 ## Projects
 
@@ -57,13 +56,9 @@ GPA: 3.289 out of 5 · Very Good with Honors
 
 **Stack:** TypeScript, React/Vite, Express 5, SQLite, Vitest, local-first
 
-## Achievements
-
-Ranked #1 nationally in Computer Science and #7 nationally in Mathematics across Faculties of Science, Egypt (2026 graduates) | #2 in Mathematics at Cairo University
-
 ## Languages
 
-Arabic — Native | English — C1-level proficiency
+Arabic — Native | English — Professional working proficiency
 
 ## More work
 
